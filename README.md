@@ -4,29 +4,19 @@
 
 **[觀看 YouTube 雙人教學影片](https://youtu.be/cOFRGfUjOW0)**
 
-## 01｜網紅沒死，只是進化了
+## 六張知識圖卡
 
-![網紅沒死，只是進化了](cards/card-01.png)
+<p align="center"><img src="cards/card-01.png" width="49%" alt="網紅沒死，只是進化了"> <img src="cards/card-02.png" width="49%" alt="觀眾想聽你的判斷"></p>
 
-## 02｜觀眾想聽你的判斷
+<p align="center"><b>01｜網紅沒死，只是進化了</b>　　<b>02｜觀眾想聽你的判斷</b></p>
 
-![觀眾想聽你的判斷](cards/card-02.png)
+<p align="center"><img src="cards/card-03.png" width="49%" alt="先讓客戶看見你做過什麼"> <img src="cards/card-04.png" width="49%" alt="用任務圖卡確認客戶的痛點"></p>
 
-## 03｜先讓客戶看見你做過什麼
+<p align="center"><b>03｜先讓客戶看見你做過什麼</b>　　<b>04｜用任務圖卡確認客戶的痛點</b></p>
 
-![先讓客戶看見你做過什麼](cards/card-03.png)
+<p align="center"><img src="cards/card-05.png" width="49%" alt="CEO 離職後，哪些工作可以交接？"> <img src="cards/card-06.png" width="49%" alt="有形的組織可以重建，無形的價值難以複製"></p>
 
-## 04｜用任務圖卡確認客戶的痛點
-
-![用任務圖卡確認客戶的痛點](cards/card-04.png)
-
-## 05｜CEO 離職後，哪些工作可以交接？
-
-![CEO 離職後，哪些工作可以交接？](cards/card-05.png)
-
-## 06｜有形的組織可以重建，無形的價值難以複製
-
-![有形的組織可以重建，無形的價值難以複製](cards/card-06.png)
+<p align="center"><b>05｜CEO 離職後，哪些工作可以交接？</b>　　<b>06｜有形的組織可以重建，無形的價值難以複製</b></p>
 
 ## 延伸閱讀
 
